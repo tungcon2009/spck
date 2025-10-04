@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang Chủ - Cửa Hàng Hoa Quả Tươi Ngon</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="/index.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f8f9fa;
+      }
+      .navbar {
+        background-color: #28a745;
+      }
+      .navbar-brand,
+      .nav-link {
+        color: white !important;
+      }
+      .hero-section {
+        background: url("https://via.placeholder.com/1920x600?text=Banner+Hoa+Quả")
+          no-repeat center center;
+        background-size: cover;
+        color: white;
+        text-align: center;
+        padding: 100px 0;
+      }
+      .hero-section h1 {
+        font-size: 3rem;
+        font-weight: bold;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+      }
+      .product-card {
+        transition: transform 0.3s;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+      .product-card:hover {
+        transform: scale(1.05);
+      }
+      .about-section,
+      .testimonials-section {
+        padding: 60px 0;
+        background-color: #fff;
+      }
+      .footer {
+        background-color: #28a745;
+        color: white;
+        padding: 40px 0;
+        text-align: center;
+      }
+      .footer a {
+        color: #f8f9fa;
+        text-decoration: none;
+      }
+      .footer a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header Section -->
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand" href="#">Hoa Quả Tươi Ngon</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#">Trang Chủ</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Sản Phẩm</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">Về Chúng Tôi</a>
+            </li>
+            <li class="nav-item" id="login-nav">
+              <a class="nav-link" href="login.html">Đăng Nhập</a>
+            </li>
+            <li class="nav-item" id="shopping-cart">
+              <a class="nav-link" href="shopping-cart.html">Giỏ hàng</a>
+            </li>
+
+            <!-- Đăng Ký -->
+            <li class="nav-item" id="register-nav">
+              <a class="nav-link" href="register.html">Đăng Ký</a>
+            </li>
+
+            <!-- Đăng Xuất (ẩn ban đầu) -->
+            <li class="nav-item d-none" id="logout-nav">
+              <a class="nav-link" href="#" id="logout-link">Đăng Xuất</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container">
+        <h1>Chào Mừng Đến Với Cửa Hàng Hoa Quả Tươi Ngon</h1>
+        <p>
+          Khám phá những loại trái cây tươi ngon nhất, được tuyển chọn kỹ lưỡng!
+        </p>
+        <a
+          href="#products"
+          style="background-color: #28a745"
+          class="btn btn-primary btn-lg mt-3"
+          >Xem Sản Phẩm</a
+        >
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-5">Sản Phẩm Nổi Bật</h2>
+        <div id="products-container" class="row">
+          <div class="col-md-4 mb-4">
+            <div class="card product-card">
+              <img
+                src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6BgUHZDEVUFzir1aQjnChINMFoaKuZRIY9RVkCPsuhcjXYCjazhMPbBGUnlARjEuaYEXG6ixgzyOGtMrvFFBelA"
+                class="card-img-top"
+                alt=""
+                style="height: 250px"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Quả Lê</h5>
+                <p>
+                  Giàu chất chống oxy hóa và vitamin C, giúp cải thiện giấc ngủ
+                  do chứa melatonin.
+                </p>
+                <p class="fw-bold">50.000 VNĐ/kg</p>
+                <a
+                  href="#"
+                  style="background-color: #28a745"
+                  class="btn btn-primary"
+                  >Thêm vào giỏ</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+      <div class="container">
+        <h2 class="text-center mb-5">Về Chúng Tôi</h2>
+        <div class="row">
+          <div class="col-md-6">
+            <img
+              src="https://bizweb.dktcdn.net/100/464/030/themes/877128/assets/slider_1.jpg?1697103031758"
+              class="img-fluid rounded"
+              alt="Về chúng tôi"
+            />
+          </div>
+          <div class="col-md-6">
+            <p>
+              Chúng tôi là cửa hàng chuyên cung cấp các loại hoa quả tươi ngon,
+              được tuyển chọn từ những nông trại uy tín nhất. Với cam kết mang
+              đến sản phẩm sạch, an toàn và chất lượng cao, chúng tôi luôn đặt
+              sức khỏe của khách hàng lên hàng đầu.
+            </p>
+            <p>
+              Hãy cùng chúng tôi khám phá thế giới trái cây tươi ngon và trải
+              nghiệm dịch vụ tận tâm!
+            </p>
+            <a href="about.html" class="btn btn-outline-primary"
+              >Tìm hiểu thêm</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+      <div class="container">
+        <h2 class="text-center mb-5">Đánh Giá Khách Hàng</h2>
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div class="card">
+              <div class="card-body">
+                <p class="card-text">
+                  "Hoa quả ở đây rất tươi và ngon, giao hàng nhanh chóng, sẽ
+                  tiếp tục ủng hộ!"
+                </p>
+                <p class="fw-bold">- Nguyễn Văn A</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card">
+              <div class="card-body">
+                <p class="card-text">
+                  "Tôi rất hài lòng với chất lượng sản phẩm và dịch vụ chăm sóc
+                  khách hàng."
+                </p>
+                <p class="fw-bold">- Trần Thị B</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card">
+              <div class="card-body">
+                <p class="card-text">
+                  "Giá cả hợp lý, trái cây sạch và an toàn, rất đáng để thử!"
+                </p>
+                <p class="fw-bold">- Lê Văn C</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 Cửa Hàng Hoa Quả Tươi Ngon. All rights reserved.</p>
+        <p>
+          <a href="#">Liên Hệ</a> | <a href="#">Chính Sách Bảo Mật</a> |
+          <a href="#">Điều Khoản Dịch Vụ</a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS and Popper.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
+
+    <!-- Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore-compat.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const currentUser = JSON.parse(localStorage.getItem("currentUser"));
+
+        const loginNav = document.getElementById("login-nav");
+        const registerNav = document.getElementById("register-nav");
+        const logoutNav = document.getElementById("logout-nav");
+        const logoutLink = document.getElementById("logout-link");
+
+        if (currentUser) {
+          // Ẩn Đăng Nhập và Đăng Ký
+          if (loginNav) loginNav.classList.add("d-none");
+          if (registerNav) registerNav.classList.add("d-none");
+
+          // Hiện Đăng Xuất
+          if (logoutNav) logoutNav.classList.remove("d-none");
+
+          // Xử lý sự kiện Đăng Xuất
+          logoutLink.addEventListener("click", function (e) {
+            e.preventDefault();
+            localStorage.removeItem("currentUser");
+            alert("Đã đăng xuất!");
+            window.location.reload();
+          });
+        }
+      });
+    </script>
+
+    <script>
+      const firebaseConfig = {
+        apiKey: "AIzaSyBvGG15d303ZCeIELlEeAC3R4zyR3w6avA",
+        authDomain: "duanmoi-fb887.firebaseapp.com",
+        projectId: "duanmoi-fb887",
+        storageBucket: "duanmoi-fb887.firebasestorage.app",
+        messagingSenderId: "965073564276",
+        appId: "1:965073564276:web:77f30231ed1aeb52659721",
+        measurementId: "G-W609XLZ764",
+      };
+
+      // Khởi tạo Firebase
+      firebase.initializeApp(firebaseConfig);
+      const db = firebase.firestore();
+
+      const productsContainer = document.getElementById("products-container");
+
+      async function loadProducts() {
+        productsContainer.innerHTML = "";
+        const snapshot = await db.collection("products").get();
+        snapshot.forEach((doc) => {
+          const product = doc.data();
+
+          const col = document.createElement("div");
+          col.className = "col-md-4 mb-4";
+
+          col.innerHTML = `
+        <div class="card product-card">
+          <img src="${product.image}" class="card-img-top" alt="${product.name}" style="height: 250px; object-fit: cover;" />
+          <div class="card-body">
+            <h5 class="card-title">${product.name}</h5>
+            <p>${product.description}</p>
+            <p class="fw-bold">${product.price} VNĐ</p>
+            <a href="#" style="background-color: #28a745" class="btn btn-primary">Thêm vào giỏ</a>
+          </div>
+        </div>
+      `;
+      
+
+          productsContainer.appendChild(col);
+        });
+      }
+
+      // Load khi mở trang
+      loadProducts();
+    </script>
+  </body>
+</html>
